@@ -1,4 +1,4 @@
-# Hey, I'm Axi 👋
+# Hey, I'm Shyam 👋
 
  First-year college student,
  Learning programming and exploring technology,
