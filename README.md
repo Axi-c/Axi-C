@@ -1,8 +1,8 @@
 # Hey, I'm Axi 👋
 
-🎓 First-year college student
-💻 Learning programming and exploring technology
-🚀 Interested in problem-solving, projects and hackathons
+ First-year college student,
+ Learning programming and exploring technology,
+ Interested in problem-solving, projects and hackathons.
 
 ## 🌱 Currently Learning
 
