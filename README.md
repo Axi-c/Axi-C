@@ -19,12 +19,6 @@ Currently working with my team on **SIH26076** — developing a personalized hom
 
 The goal is to make weather information more relevant to different types of users by prioritizing the information they actually need.
 
-## 🔨 Projects
-
-More projects and learning experiments will be added as I build and learn.
-
-## 🎯 Current Focus
-
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/s_h_y_a_m._.1) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@ShyamTrigger) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@P Shyam) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:triggershyam@gmail.com) 
 
